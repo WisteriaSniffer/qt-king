@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Build artifacts & local secrets
+dist/qt-king-*
+.env
+*.cnf
+*.qtb

@@ -1,0 +1,9 @@
+# version 5b01c28
+# 2026-12-08 测试环境默认配置通过 qt_switch.sh 完成 CE → 企业版 → CE，两个方向停写后均精确对账，企业版期间的数据两端一致。
+# 修正时分段比较副本多出的行，连接和语句加客户端时限，同步服务加内存上限。五个运行时脚本没有变。程序和脚本的 SHA-256 如下。
+7924de973865d83c04f16b0ce3c54e99e9627fb6240fe7fcfec7521503b3522d  dist/qt-king-linux-amd64
+7bcc80502739bacc299ee74bcf6368c855bcf5a1673f7c4270b7a7e097cc1638  scripts/qt_check.sh
+5bc6923f9c73db33de41e16959db564031cf76e4dcb3d0c1d963f21c64544802  scripts/qt_switch.sh
+0cc875f3f1966ffcbf31866cf5fff759e1899f9a5b4e73c76afb32466173a22e  scripts/qt_guard.py
+f4095935013bba50d098bb8aa5fa5a0313e530a2bb2a10d17758522b1d81e6d6  scripts/qtcut.py
+8d8f09fa15cd04df35876a737b7384a456a0e3b930d68576d38bb91651b66db0  scripts/ee_access.sh
